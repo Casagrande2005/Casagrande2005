@@ -13,12 +13,13 @@
 html{scroll-behavior:smooth}
 body{font-family:'Inter',sans-serif;background:var(--crema);color:var(--texto);line-height:1.7}
 
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(247,243,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(196,169,106,.2);display:flex;align-items:center;justify-content:space-between;padding:.9rem 4rem}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:#284d3c;border-bottom:1px solid rgba(247,243,238,.22);display:flex;align-items:center;justify-content:space-between;padding:.9rem 4rem}
 .nav-logo img{height:34px;display:block}
 .nav-links{display:flex;gap:2.5rem;list-style:none}
-.nav-links a{text-decoration:none;color:var(--suave);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:color .2s}
-.nav-links a:hover{color:var(--verde)}
-.nav-cta{background:var(--verde)!important;color:var(--crema)!important;padding:.5rem 1.3rem;border-radius:2px}
+.nav-links a{text-decoration:none;color:var(--crema);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:#ecd6a4}
+nav a:focus-visible{outline-color:#ecd6a4}
+.nav-cta{background:var(--crema)!important;color:#284d3c!important;padding:.5rem 1.3rem;border-radius:2px}
 
 .hero{background:var(--verde)}
 
@@ -176,8 +177,8 @@ dialog.lb img{max-width:100%;max-height:90vh}
       <div class="hero-actions"><a class="cg-btn cg-btn-primary" href="#contacto">Consultar por vacantes</a><a class="cg-btn cg-btn-secondary" href="#sedes">Conocer las sedes</a></div>
     </div>
     <picture class="hero-photo">
-      <source media="(max-width: 700px)" srcset="assets/jardin-portada-movil.webp">
-      <img src="assets/jardin-portada.webp" alt="Jardín de Casa Grande, sede La Lucila" fetchpriority="high" width="700" height="394">
+      <source media="(max-width: 700px)" srcset="assets/portada-jardin-la-lucila-720.webp">
+      <img src="assets/portada-jardin-la-lucila-1280.webp" alt="Jardín de Casa Grande, sede La Lucila" fetchpriority="high" width="1280" height="720">
     </picture>
   </div>
 </section>
