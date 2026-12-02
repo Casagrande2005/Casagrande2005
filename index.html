@@ -188,7 +188,6 @@ dialog.lb img{max-width:100%;max-height:90vh}
     <p>Casa Grande es una residencia asistida para mujeres mayores, fundada por la Prof. Verónica Hountas y el Dr. Daniel Cosacow. Desde nuestros inicios combinamos experiencia médica con calidez humana para brindar un cuidado verdaderamente personalizado.</p>
     <p>Más que una residencia, somos una casa. Cada residente tiene su historia, sus costumbres y sus vínculos — y eso es exactamente lo que cuidamos todos los días.</p>
     <p>Contamos con dos sedes en zona norte del Gran Buenos Aires, con amplios jardines, pileta y espacios pensados para que la vida cotidiana sea activa, alegre y plena.</p>
-    <p><strong>Dirección médica:</strong> Dr. César Cosacow, especialista en Medicina Interna.</p>
     <div class="nos-firma">Familia Hountas · Cosacow</div>
   </div>
   <div class="nos-foto">
@@ -201,12 +200,12 @@ dialog.lb img{max-width:100%;max-height:90vh}
   <div class="cg-sedes-grid"><article class="cg-sede">
   <img src="assets/mini-4.webp" srcset="assets/mini-4.webp 480w, assets/galeria-4.webp 700w" sizes="(max-width: 700px) 92vw, 45vw" alt="Pileta de Casa Grande, sede Martínez" loading="lazy" decoding="async" width="680" height="380">
   <div class="cg-sede-copy"><h3>Sede Martínez</h3><p>Av. Sir Alexander Fleming 2539, Martínez</p><p>Habitaciones dobles con baño privado, espacios comunes y jardín. La sede cuenta con pileta.</p>
-    <div class="cg-sede-links"><a href="tel:+541147173929" aria-label="Llamar a la sede Martínez al 011 4717-3929">011 4717-3929</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Grande%2C%20Av.%20Sir%20Alexander%20Fleming%202539%2C%20Mart%C3%ADnez%2C%20Buenos%20Aires%2C%20Argentina" aria-label="Ver sede Martínez en Google Maps">Ver mapa</a></div>
+    <div class="cg-sede-links"><a href="tel:+541147173929" aria-label="Llamar a la sede Martínez al 011 4717-3929">011 4717-3929</a><a class="cg-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Grande%2C%20Av.%20Sir%20Alexander%20Fleming%202539%2C%20Mart%C3%ADnez%2C%20Buenos%20Aires%2C%20Argentina&amp;query_place_id=ChIJLzecyvuwvJURsuDEGSDly18" target="_blank" rel="noopener noreferrer" aria-label="Ver sede Martínez en Google Maps">Ver mapa</a></div>
   </div>
 </article><article class="cg-sede">
   <img src="assets/mini-3.webp" srcset="assets/mini-3.webp 270w, assets/galeria-3.webp 720w" sizes="(max-width: 700px) 92vw, 45vw" alt="Jardín de Casa Grande, sede La Lucila" loading="lazy" decoding="async" width="680" height="380">
   <div class="cg-sede-copy"><h3>Sede La Lucila</h3><p>Domingo de Acassuso 989, La Lucila</p><p>Habitaciones dobles con baño privado, jardín y espacios para actividades y encuentros.</p>
-    <div class="cg-sede-links"><a href="tel:+541147901207" aria-label="Llamar a la sede La Lucila al 011 4790-1207">011 4790-1207</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Grande%2C%20Domingo%20de%20Acassuso%20989%2C%20La%20Lucila%2C%20Buenos%20Aires%2C%20Argentina" aria-label="Ver sede La Lucila en Google Maps">Ver mapa</a></div>
+    <div class="cg-sede-links"><a href="tel:+541147901207" aria-label="Llamar a la sede La Lucila al 011 4790-1207">011 4790-1207</a><a class="cg-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Grande%2C%20Domingo%20de%20Acassuso%20989%2C%20La%20Lucila%2C%20Buenos%20Aires%2C%20Argentina&amp;query_place_id=ChIJpVC5LWexvJURE9dXliMQnEw" target="_blank" rel="noopener noreferrer" aria-label="Ver sede La Lucila en Google Maps">Ver mapa</a></div>
   </div>
 </article></div>
 </section>
@@ -322,6 +321,13 @@ document.querySelectorAll('.g-item').forEach(a => a.addEventListener('click', e 
 }));
 galeria.addEventListener('click', e => { if (e.target === galeria) galeria.close(); });
 galeria.addEventListener('close', () => foto.removeAttribute('src'));
+</script>
+<script>
+if (navigator.userAgentData?.mobile ||
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+  document.querySelectorAll('.cg-map-link').forEach(link => { link.target = '_self'; });
+}
 </script>
 </body>
 </html>
